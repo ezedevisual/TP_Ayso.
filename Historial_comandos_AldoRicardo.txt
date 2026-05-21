@@ -1,0 +1,412 @@
+pwd
+ls
+man ls
+ls
+-ls
+ls -ls
+cat README
+ls -l
+pwd
+man ls
+ls -l
+}
+ls -l
+exit
+pwd
+ls
+ls -l
+cat << fin
+hola 
+como 
+estas
+fin
+
+cat << fin >> practica
+hola
+como 
+estas
+fin
+
+ls -l
+cat << fin >> practica
+bien 
+hecho
+fin
+
+ls -l
+cd practica
+cd practica.txt
+ls -l
+cat practica
+ssh-keygen
+ls -l
+cd
+cd..
+ls
+pwd
+ls -l
+cat carpeta_compartida//
+cat carpeta_compartida
+cd carpeta_compartida
+ls -l
+cd ..
+ls -l
+ls
+cd README
+cat README
+ls -l
+cat repogit
+cd repogit
+ls -l
+cd ..
+ls -l
+pwd
+ls
+cd ..
+ls -l
+cd ..
+ls -l
+cd home
+ls -l
+pwd
+cd vagrant
+pwd
+ls -l
+ssh-keygen
+}pwd
+pwd
+ls -l
+cat $HOME/.ssh/*.pub
+ls -l
+pddvagpwdls -llsssS0lllll
+cdls -l
+lslslslllsllll
+ls -lcdls 
+pwd
+cd
+mkdir repogit
+ls -l
+cd repogit
+ls -l
+cd
+pwd
+ls -l
+cd repogit
+git clone git@github.com:ezedevisual/TP_Ayso..git
+lllgt ttttlogit@github.com:ezedevisual/TP_Ayso..gityyyskk
+cd TP_Ayso./cd
+cd TP_Ayso./
+pwd
+ls -l
+cd..
+pwd
+cd../
+cd ..
+pws
+pwd
+cdccddddddcdcd//cdce+ppls-l
+pwd
+ls -l
+pwd p plslllllllllllllllllllds
+cd r pwd
+pwd
+$
+ls $ pwdcd ..
+pw
+pwd
+ls 
+cd repogit/
+cd TP_Ayso./
+ls -l
+cd ..
+pwd
+ls -l
+cd repogit/
+cdppplppppc .cccccT
+c.
+cd..
+~$ cd  p
+pwd
+cd ..}
+cd .
+cd ..
+ls -l
+vagrant halt
+exit
+ls -l
+cd practica
+cat practica
+echo "hola"
+echo "hola todo bien" | wc
+cat practica | grep bien
+cat << fin >> practica
+revisador de varias letras ok
+fin
+
+cat practica | grep de | grep ok
+cat practica | head -1
+cat practica | head
+cap practica | tail -1
+cat practica | tail -1
+cat practica | tail
+cat /prop/cpuinfo
+pwd
+ls -l
+cat /proc/cpuinfo
+cat /proc/cpuinfo | grep "model name"
+cat /proc/cpuinfo | grep "model name" | tail -1
+mkdir clases
+ls -l
+mv practica clases/
+ls -l
+cat clases
+cd clases
+ls -l
+cp practica ..
+ls
+cd ..
+ls -l
+rm -i practica
+ls
+mkdir borrame
+ls
+rmdir -i borrame
+ls
+mkdir i borrame
+ls
+rmdir i borrame
+ls
+rm -ri clases/
+ls
+cd clases
+cd ..
+rm clases
+cd clases
+cat << fin > practicando
+hola soy 2
+fin
+
+ls
+cd ..
+ls
+rm -ri clases/
+ls
+history
+history > historial_clase_3.txt
+ls
+mv historial_clase_3.txt carpeta_compartida
+ls
+vim clases_3
+ls
+mkdir -p padres/{mama,papa}/hijo{1..3}
+ls 
+cd padres
+ls
+cd mama
+ls
+sudo snap install tree
+cd ..
+tree padres
+mkdir -p tios/{mama_1,papa_1}/hijo{1..5}.mama/perro}
+treen tios
+tree tios
+rm -ri tios
+y
+ls
+rm -r tios
+ls
+ls snap
+mkdir -p tios/{mama_1,papa_1}/{hijo{1..5}.mama/perro}
+tree tios
+rm -r tios
+mkdir -p tios/{mama_1,papa_1}/{hijo{1..5}.mama/perro}
+rm -r tios
+mkdir -p tios/{{mama_1,papa_1}/hijo{1..5}.mama/perro}
+tree tios
+mkdirn -p ejemplo/{{papa,mama}/hijo{1..5},mama/perro}
+mkdir -p ejemplo/{{papa,mama}/hijo{1..5},mama/perro}
+tree ejemplo
+ls
+cat /etc/passwd
+sudo usserad eze
+sudo useradd eze
+cat /etc/passwd
+ls -l
+sudo passwd eze
+su sofia
+su eze
+pwd
+sudo usermod -s /bin/bash eze
+cat etc/passwd
+cat /etc/passwd
+pwd
+sudo userdel eze
+sudo kill 2935
+sudo kill -9 2935
+su eze
+cat /etc/passwd
+sudo userdel eze
+cat /etc/passwd
+sudo useradd -m -s /bin/bash ezequi
+cat /etc/passwd
+ls -l /home/
+sudo passwd ezequi
+sudo usermod -c "Ezequiel Ricardo" ezequi
+cat /etc/passwd
+pwd
+ls
+ls -l /home/
+ls -l /home/bash -m user1
+sudo useradd -s /bin/bash -m user1
+sudo passwd user1
+sudo cat /etc/shadow
+sudo cat /etc/shadow | grep user1
+sudo cat /etc/shadow | grep user1 | awk -F `:´ `(print$2)´
+sudo cat /etc/shadow | grep user1 | awk -F ':' '{print$2}'
+sudo useradd - s /bin/bash -m -p "$($y$j9T$RmwYJvcd7ITrjccLoeM2N1$AtwXy4yK7BT6H
+I5KGcVqeb8xglmD1xE07owvU9UaqZ
+cd ..
+
+
+
+sudo useradd - s /bin/bash -m -p "$
+d..
+cd ..
+pwd
+w
+vpwd
+sudo useradd -s /bin/bash -m -p "$($y$j9T$RmwYJvcd7ITrjccLoeM2N1$AtwXy4yK7BT6HI5KGcVqeb8xglmD1xE07owvU9UaqZ.)" usepwd
+.
+sudo useradd -s /bin/bash -m -p "$(cpwd
+cd cd ..
+c.
+exi exitexit
+exit
+su ezequi
+sudo cat /etc/shadow | grep user1 | awk -F ':' '{print$2}'
+sudo useradd -s /bin/bash -m -p "$(sudo cat /etc/shadow | grep user1 | awk -F ':' '{print$2}'
+sudo cat /etc/shadow | grep user1 | awk -F ':' '{print$2}'
+sudo useradd -s /bin/bash -m -p "$ 
+pwd
+ls -
+ls
+sudo unsermod -s /bin/bash user4
+sudo usermod -s /bin/bash user4
+sudo useradd -m -s /bin/bash user4
+sudo passwd user4
+sudo cat /etc/shadow | grep user4 | awk -F ':' '{print}'
+sudo cat /etc/shadow | grep user4 | awk -F ':' '{print$2}'
+sudo useradd -s /bin/bash -m -p "$(sudo cat /etc/shadow | grep user4 | awk -F ':' '{print$2}')" user_copia_contra
+cat /etc/passwd
+sudo cat /etc/shadow
+sudo userdel usepwd
+sudo cat /etc/shadow
+sudo userdel user1
+sudo groupadd grupos_eze
+sudo cat /etc/groupad
+cat /etc/group
+sudo usermod -g grupos_eze user4
+cat /etc/group
+sudo usermod -G grupos_eze user4
+cat /etc/group
+pwd
+ls
+exit
+ls -l
+cd repogit
+ls -l
+cd TP_Ayso./
+ls -l
+pwd
+cat /etc/passwd
+man grep
+grep UBUNTU /etc/passwd
+grep ubuntu /etc/passwd
+grep -i Ubuntu /etc/passwd
+grep -i ubuntu /etc/passwd | awk -F ':' '{print$2}' > datos_usuario.txt
+whoami
+echo "Usuario=$(whoami)" >> datos_usuario.txt
+cat datos_usuario.txt
+gid add .
+git add .
+git config --global user.email "Ezequielricardo18@gmail.com"
+git config --global user.name "Ezeericardo"
+ls -l
+cd repogit
+ls
+cd TP_Ayso./
+ls
+git commit -m "ADD: agregado 1er ejercicio sobre datos_usuarios.txt"
+git status
+grep "model name" /proc/cpuinfo | head -n1 > info_pc.txt
+cat info_pc.txt
+git add info_pc.txt
+git commit -m "Feat:Añadiendo informacion del CPU "
+man grep
+man sort
+grep -v "nologin" /etc/passwd | head -n10 | sort -t ':' -k7 > lista_ordenada
+git add lista_ordenada
+git commid -m "ADD: listado de usuarios ordenada"
+git commit -m "ADD: listado de usuarios ordenada"
+man heredoc
+cat << fin >> README.md
+Alumno : Aldo Ezequiel Ricardo
+Division : 116
+Turno : Mañana
+fin
+
+git add README.md
+git commit -m "docs: Agregando info de alumno a README"
+cd ..
+kdir -p TP1/{arquitectura,so}/clase{1..5},so/clase6)
+mkdir -p TP1/{{arquitectura,so}/clase{1..5},so/clase6}
+tree TP1/
+ls
+cat << fin < scrip_dir.sh
+mkdir -p TP1/{{arquitectura,so}/clase{1..5},so/clase6}
+fin
+
+cat << fin > scrip_dir.sh
+mkdir -p TP1/{{arquitectura,so}/clase{1..5},so/clase6}
+fin
+
+ls -l
+sudo chmod 777 scrip_dir.sh
+ls -l
+git add scrip_dir.sh
+mv scrip_dir.sh script_dir.sh
+ls-l
+ls -l
+git add script_dir.sh
+cd repogit
+ls
+cd TP_Ayso./
+git add script_dir.sh
+rm -ri script_dir.sh
+cd ..
+cd..
+cd ..
+rm -ri script_dir.sh
+ls -l
+cd repogit
+ls
+cd TP_Ayso./
+sudo chmod 777 scrip_dir.sh
+cat << fin < scrip_dir.sh
+mkdir -p TP1/{{arquitectura,so}/clase{1..5},so/clase6}
+fin
+
+cat << fin > scrip_dir.sh
+mkdir -p TP1/{{arquitectura,so}/clase{1..5},so/clase6}
+fin
+
+ls
+ls -l
+sudo chmod 777 scrip_dir.sh
+ls -l
+mv scrip_dir.sh script_dir.sh
+ls -l
+git add script_dir.sh
+git commit -m "ADD: Añadiendo script"
+git push
+history -a
